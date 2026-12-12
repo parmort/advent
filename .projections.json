@@ -20,7 +20,13 @@
     "dispatch": "python {dirname} < input/{dirname}.in",
     "template": [
       "def run(lines: list[str]) -> int:",
-      "    return -1"
+      "    pass"
     ]
+  },
+  "*/p1.py": {
+    "alternate": "{}/p2.py"
+  },
+  "*/p2.py": {
+    "alternate": "{}/p1.py"
   }
 }
