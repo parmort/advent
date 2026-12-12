@@ -19,9 +19,7 @@
     "type": "part",
     "dispatch": "python {dirname} < input/{dirname}.in",
     "template": [
-      "from typing import List",
-      "",
-      "def run(lines: List[str]) -> int:",
+      "def run(lines: list[str]) -> int:",
       "    return -1"
     ]
   }
