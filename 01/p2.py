@@ -1,11 +1,8 @@
 from typing import List
 from collections import Counter
 
-def run(l: List[int], r: List[int]) -> int:
-    cr = Counter(r)
-    ans = 0
+def run(lines: List[str]) -> int:
+    ids = Counter(lines)
 
-    for id in l:
-        ans += id * cr[id]
-
-    return ans
+    a, b, c = [int(x[0]) for x in ids.most_common()[:-4:-1]]
+    return a * b * c
